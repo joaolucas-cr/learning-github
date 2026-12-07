@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-      - use: actions/checkout@v4
+        uses: actions/checkout@v4
 
       - name: say hi
-      - run: echo "hi, heu"
+        run: echo "hi, heu"
