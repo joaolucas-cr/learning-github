@@ -1,0 +1,18 @@
+name: Build workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  building:
+    name: Running some script
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+      - use: actions/checkout@v4
+
+      - name: say hi
+      - run: echo "hi, heu"
